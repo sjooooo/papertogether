@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use PaperTogether in teaching or research, please cite this software."
+title: "PaperTogether"
+type: software
+version: "1.0.0"
+date-released: "2026-08-14"
+authors:
+  - name: "PaperTogether Contributors"
+license: MIT
+repository-code: "https://github.com/sjooooo/papertogether"
